@@ -21,6 +21,8 @@ cacheKey('user.list.likes', 360, function () {
 
 ### cacheKeyRemove(string $key)
 
+> Remove cache
+
 Examples
 ```php
 cacheKeyRemove('user.profile.photo');
