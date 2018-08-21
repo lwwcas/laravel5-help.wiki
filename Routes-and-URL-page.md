@@ -50,14 +50,14 @@ URL at the moment
 http://yousite.dev/en/dashboard
 
 ```php
-echo switchLocale(‘pt’);
+echo switchLocale('pt');
 // return
 // /pt/dashboard
 
 ```
 
 ```php
-echo switchLocale(‘en’);
+echo switchLocale('en');
 // return
 // /en/dashboard
 
@@ -65,7 +65,7 @@ echo switchLocale(‘en’);
 
 Example
 ```php
-$url = switchLocale('pt');
+$url = switchLocale('pt);
 echo url($url);
 // http://yousite.dev/pt/dashboard
 
