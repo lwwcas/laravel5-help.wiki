@@ -2,6 +2,8 @@
 
 ### currentPage()
 
+> Returns the current page.
+
 URL at the moment
 http://yousite.dev/en/dashboard/setup
 
@@ -26,6 +28,8 @@ echo currentPage();
 
 ### currentPageWithoutLocale()
 
+> Returns the current page, independent of locale.
+
 URL at the moment
 http://yousite.dev/en/dashboard/setup
 
@@ -39,6 +43,8 @@ echo currentPageWithoutLocale();
 ***
 
 ### switchLocale(string $locale)
+
+> Switches the current locale.
 
 URL at the moment
 http://yousite.dev/en/dashboard
@@ -71,6 +77,8 @@ echo url($url);
 
 ### locales()
 
+> Provides all available locales.
+
 ```php
 array:2 [▼
   "en" => array:4 [▼
@@ -91,6 +99,8 @@ array:2 [▼
 ***
 
 ### locale(?string $locale = null)
+
+>Returns the current locale if the locale parameter is null. Otherwise, it sets the application locale.
 
 URL at the moment
 http://yousite.dev/en/dashboard
